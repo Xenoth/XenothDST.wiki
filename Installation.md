@@ -1,7 +1,7 @@
 For now XenothDST can only be installed by hand.<br>
 We're waiting to reach the first release goals before uploading it to Steam Workshop.
 
-# [Manual installation](#manual-installation)
+# Manual installation
 
 Download or clone the .git :
 ```bash
