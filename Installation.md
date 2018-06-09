@@ -1,7 +1,7 @@
 For now XenothDST can only be installed by hand.<br>
 We're waiting to reach the first release goals before uploading it to Steam Workshop.
 
-# [Manual installation](#manual_installation)
+# [Manual installation](#manual-installation)
 
 Download or clone the .git :
 ```bash
@@ -13,5 +13,5 @@ mv XenothDST/Xenoth/ C:\Program Files (x86)\Steam\steamapps\common\Don't Starve 
 ```
 Remember that you must install manually the same version of this mod for each players and the host.
 
-# [Steam Workshop](#steam_workshop)
+# [Steam Workshop](#steam-workshop)
 Stay turned!
