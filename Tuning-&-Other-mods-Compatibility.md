@@ -1,14 +1,15 @@
 XenothDST should run with other mords without any technical and gameplay issues.<br>
-But there are two points you should care:
-* You have installed an Equipable Item
-* You have installed a NPC
+Indeed, the Nudist and Animal's Lover perks are bothed based on the vanilla game's items.
+So there are two points you should care:
+* [You have installed an Equipable Item](#adding-an-equipable-item-which-doesnt-dress-xenoth)
+* [You have installed a NPC](#adding-a-passiveneutral-animal)
 
 And for both case you may need update Xenoth's tuning file:
 ```bash
 Xenoth/scripts/tuning_xenoth.lua
 ```
 
-## Aadding an equipable item which doesn't dress Xenoth
+## Adding an equipable item which doesn't dress Xenoth
 If you have installed such a mod, like another amulet named "Beefalo Amulet".<br>
 You agree that wearing an amulet should not dress Xenoth, then you need to locate this block and append your item's fullname:
 ```lua
