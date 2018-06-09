@@ -1,6 +1,5 @@
 ## Authors
-* Carow WIP
-* Xenoth WIP
-
+* Carowouine : Art
+* Xenoth : Coding
 ## Using
 * Template WIP
