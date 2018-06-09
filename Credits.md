@@ -1,5 +1,5 @@
 ## Authors
-* Carowouine : Art
-* Xenoth : Coding
+* Art : [Carowouine](https://furaffinity.net/user/carowouine)
+* Coding and Xenoth's owner : Pol Bailleux (Xenoth)
 ## Using
-* Template WIP
+* Created using [Extended Sample Character Template](https://forums.kleientertainment.com/topic/46849-tutorial-using-extended-sample-character-template/ "ESCT's Tutorial") by Dleowolf.
