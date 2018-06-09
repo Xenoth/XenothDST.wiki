@@ -6,6 +6,6 @@ It was created for personal uses, playing DST with friends, and everyone who wan
 # Table of Contents
 * [Installation](https://github.com/Xenoth/XenothDST/wiki/Installation)
 * [Gameplay](https://github.com/Xenoth/XenothDST/wiki/Gameplay)
-* [Tuning & Other mods Compatibility](https://github.com/Xenoth/XenothDST/wiki/Tuning_&_Other_mods_Compatibility)
+* [Tuning & Other mods Compatibility](https://github.com/Xenoth/XenothDST/wiki/Tuning-&-Other-mods-Compatibility)
 * [Troubleshooting](https://github.com/Xenoth/XenothDST/wiki/Troubleshooting)
 * [Credits](https://github.com/Xenoth/XenothDST/wiki/Credits)
