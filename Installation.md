@@ -13,5 +13,5 @@ mv XenothDST/Xenoth/ C:\Program Files (x86)\Steam\steamapps\common\Don't Starve 
 ```
 Remember that you must install manually the same version of this mod for each players and the host.
 
-# [Steam Workshop](#steam-workshop)
+# Steam Workshop
 Stay turned!
