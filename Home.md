@@ -6,7 +6,7 @@ It was created for personal uses, playing DST with friends, and for everyone who
 
 Many thanks to [Carowouine](https://furaffinity.net/user/carowouine) for her help doing the sprites, and motivating me to create this mod! ❤️ 
 
-If you notice any typo errors or mistakes into this Wiki please [create an issue](https://github.com/Xenoth/XenothDST/issues) or contact me at xenothvalack@gmail.com.
+If you notice any typo errors or mistakes into this Wiki please fix it or [create an issue](https://github.com/Xenoth/XenothDST/issues) or contact me at xenothvalack@gmail.com.
 
 # Table of Contents
 * [Installation](https://github.com/Xenoth/XenothDST/wiki/Installation). This page will show you how to install Xenoth to your game.
