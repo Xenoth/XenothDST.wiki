@@ -1,5 +1,5 @@
 XenothDST should run with other mords without any technical and gameplay issues.<br>
-Indeed, the Nudist and Animal's Lover perks are bothed based on the vanilla game's items.
+Indeed, the Nudist and Animal's Lover perks are bothed based on the vanilla game's items.<br>
 So there are two points you should care:
 * [You have installed an Equipable Item](#adding-an-equipable-item-which-doesnt-dress-xenoth)
 * [You have installed a NPC](#adding-a-passiveneutral-animal)
