@@ -11,7 +11,7 @@ And then move the folder Xenoth into Don't Starve Together's mods folder which s
 ```bash
 mv XenothDST/Xenoth/ C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods
 ```
-Remember that you must install by hand the same version of this mod for each players and the host.
+Remember that you must install manually the same version of this mod for each players and the host.
 
 # Steam Workshop
 Stay turned!
