@@ -3,11 +3,11 @@
 * [Steam Workshop](#steam-workshop)
 * [Uninstalling](#uninstalling)
 
-If you want to update or reinstall this mod please [Uninstall](#uninstalling) it first.
-
 # Manual Installation
 
-First download or clone the .git :
+If you already have installed this mod please [Uninstall](#uninstalling) it first.<br>
+
+Download or clone the .git :
 ```bash
 git clone https://github.com/Xenoth/XenothDST.git
 ```
