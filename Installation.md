@@ -24,4 +24,4 @@ We're waiting to reach the first release goals before uploading it to Steam Work
 
 # Uninstalling 
 * If was manually installed delete ```Don't Starve Together\mods\Xenoth```.
-* For the Steam Workshop method got to mod's page and **unsubscribe**.
+* For the Steam Workshop method go to the mod's Workshop page and **unsubscribe**.
