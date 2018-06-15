@@ -7,16 +7,16 @@
 
 If you already have installed this mod please [Uninstall](#uninstalling) it first.<br>
 
-Download or clone the .git :
+[Download](https://github.com/Xenoth/XenothDST/releases) the last release or clone the .git :
 ```bash
 git clone https://github.com/Xenoth/XenothDST.git
 ```
 
-Then move the folder ```XenothDST\Xenoth``` into Don't Starve Together ```mods``` folder which should be located here :
+Then move the downloaded/cloned folder ```XenothDST``` into Don't Starve Together ```mods``` folder which should be located here :
 ```bash
-mv XenothDST/Xenoth/ C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods
+mv XenothDST/ C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods
 ```
-Remember that you must install manually the same version of this mod for each players and the host.
+Remember that you must install the same version of this mod for each players and the host.
 
 # Steam Workshop
 For now XenothDST can only be installed by hand.<br>
