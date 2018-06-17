@@ -8,6 +8,10 @@ Many thanks to [Carowouine](https://furaffinity.net/user/carowouine) for her hel
 
 If you notice any typo errors or mistakes into this Wiki please fix it or [create an issue](https://github.com/Xenoth/XenothDST/issues) or contact me at xenothvalack@gmail.com.
 
+## Other links
+* **Forum Thread**: To_add
+* **Steam Workshop**: To_add
+
 # Table of Contents
 * [Installation](https://github.com/Xenoth/XenothDST/wiki/Installation). This page will show you how to install Xenoth to your game.
 * [Gameplay](https://github.com/Xenoth/XenothDST/wiki/Gameplay). Explains Xenoth's perks and stats.
