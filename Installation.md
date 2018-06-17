@@ -19,8 +19,7 @@ mv XenothDST/ C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Togethe
 Remember that you must install the same version of this mod for each players and the host.
 
 # Steam Workshop
-For now XenothDST can only be installed by hand.<br>
-We're waiting to reach the first release goals before uploading it to Steam Workshop. Stay Turned!
+Subscribe the mod here : to_add
 
 # Uninstalling 
 * If was manually installed delete ```Don't Starve Together\mods\Xenoth```.
