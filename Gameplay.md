@@ -7,7 +7,7 @@ Oh and if you have any issues about a dragon hating meat then I'm totally happy!
 # Perks
 
 ***Nudist :** Gains Sanity if not wearing armors <br>
-***Vegetarian Dreg :** Loses Sanity eating meat <br>
+***Vegetarian Derg :** Loses Sanity eating meat <br>
 ***Used to Obscurity :** Night drains less Sanity than the others<br>
 ***Animals Lover :** Loses Sanity if Hitting and Killing animals<br>
 
